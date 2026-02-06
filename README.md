@@ -25,7 +25,7 @@ Aplicación web desarrollada como prueba técnica para la posición de Front End
 
 1.  Clonar el repositorio:
     ```bash
-    git clone <TU_URL_DEL_REPO_AQUI>
+    git clone https://github.com/zScalper/prueba-myper-vuejs.git
     ```
 
 2.  Instalar dependencias:
